@@ -13,4 +13,4 @@ O mock (simulação) atua como um substituto temporário para o hardware real (E
 Entender a lógica de interceção dos comandos do terminal. Foi necessário usar corretamente a função strcmp() para ler o attr_name e garantir que as funções attr_show (leitura via cat) e attr_store (escrita via echo) atualizavam as variáveis corretas (mock_led, mock_ldr, mock_threshold), respeitando os limites estabelecidos pela função clamp_percent.
 
 ### Contribuicoes de cada integrante.
-Caio e André ficaram responsáveis pela atividade e ,depois de conversarem e pensarem sobre a lógica para fazer a task, conseguiram chegar a uma solução para o problema, com ajuda de toda a equipe também.
+Caio e André ficaram responsáveis pela atividade e, depois de conversarem e pensarem sobre a lógica para fazer a task, conseguiram chegar a uma solução para o problema, com ajuda de toda a equipe também.
