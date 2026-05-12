@@ -1,19 +1,8 @@
 ![alt](url)!
 
-Descrever as configurações realizadas na Arduino IDE (placa, porta, etc.).
-
-Incluir um print da tela do Monitor Serial mostrando a mensagem de sucesso.
-
-Listar as dificuldades encontradas (ex: driver da placa, permissões da porta serial) e as soluções aplicadas.
-
-Enumerar as contribuições de cada integrante.
-Joao
-Tiago
 <img width="1920" height="1080" alt="Tarefa1 1-Codigo" src="https://github.com/user-attachments/assets/e38b1421-af00-4203-8da3-2dcf75f09b3a" />
 <img width="1920" height="1080" alt="Tarefa1 1" src="https://github.com/user-attachments/assets/cf23f09d-0722-4a74-920d-e29c182dba4c" />
 <img width="1920" height="1080" alt="Tarefa1 2" src="https://github.com/user-attachments/assets/4912eb04-6616-4dfd-bcd9-b51fd59fab05" />
-<img width="1920" height="1080" alt="Tarefa1 3-Baixo" src="https://github.com/user-attachments/assets/cd24df09-d04a-42a2-81f6-c9c372a746d7" />
-<img width="1920" height="1080" alt="Tarefa1 3" src="https://github.com/user-attachments/assets/40a29b9c-a332-4e40-b4a0-994132e532df" />
 
 # 1.3. Prototipação e Teste do Sensor LDR
 
@@ -36,11 +25,6 @@ A montagem foi realizada em protoboard utilizando os seguintes pinos:
 O código foi desenvolvido via Arduino IDE e organizado no diretório `firmware/tarefa_ldr/`.
 
 ```cpp
-/* 
- * Tarefa 1.3 - Monitoramento de Luminosidade
- * Leitura analógica via GPIO 15
- */
-
 #define LDR_PIN 15
 
 void setup() {
@@ -50,7 +34,6 @@ void setup() {
 }
 
 void loop() {
-  // Realiza a leitura analógica (0 a 4095)
   int valorLDR = analogRead(LDR_PIN);
 
   Serial.print("Valor Lido: ");
@@ -67,11 +50,12 @@ O funcionamento foi validado através do Monitor Serial, observando a variação
 
 * **Ambiente Iluminado:** Valores altos (próximos de 4095).
 
-> **[ADICIONAR AQUI: Print do Monitor Serial com luz]**
+<img width="329" height="301" alt="Tarefa1 3-Afastamento" src="https://github.com/user-attachments/assets/e3afdc35-cc18-41be-ac9e-7d00e9e3b441" />
 
 * **Ambiente Escuro (Sensor coberto):** Valores baixos.
 
-> **[ADICIONAR AQUI: Print do Monitor Serial no escuro]**
+<img width="354" height="338" alt="Tarefa1 3-Aproximacao" src="https://github.com/user-attachments/assets/492b0d47-5bce-4551-bc6a-d2345b0eaf90" />
+
 
 ## Dificuldades e Soluções
 
